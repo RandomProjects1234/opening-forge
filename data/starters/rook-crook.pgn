@@ -1,0 +1,120 @@
+[Event "Sac the Rook Crook Gambit (repertoire)"]
+[Site "Sac the Rook Crook Gambit"]
+[Date "????.??.??"]
+[Round "-"]
+[White "You"]
+[Black "Petrov player"]
+[Result "*"]
+[Orientation "white"]
+
+{ White repertoire. Let Black's knight steal your rook, then lock it in the corner and hunt the king. A real rook sacrifice in the Petrov that the engine rates as sound. }
+1. e4 { King's pawn. Nothing special yet. } 1... e5 { Black mirrors you. } 2. Nf3
+{ Develop and hit the e5 pawn. [%cal Yf3e5] } 2... Nf6
+{ Petrov's Defence. Black ignores the threat and hits your e4 pawn instead. This is the opening where the Rook Crook lives. [%cal Rf6e4] }
+3. d4 { 3.d4! The Modern Attack, a normal and respected move. Break open the centre. [%cal Yd4e5] }
+3... Nxe4 { Black grabs your e4 pawn. Don't panic: you get it back at once. } ( 3... exd4
+{ [3...exd4: Normal Petrov] Black takes on d4 instead of e4. } 4. e5 { Push and kick the knight. }
+4... Ne4 { The knight jumps in. } 5. Qxd4 { Win your pawn back. } 5... d5
+{ Black supports the knight. } 6. exd6 { Capture en passant. } 6... Nxd6 { Black takes back. } 7.
+Nc3 { Develop. You have a nice, free position. } ) 4. dxe5
+{ Take back on e5. From here the moves leave every named opening. } 4... Bc5
+{ Black's bishop aims at f2, the weakest square in your camp. The knight on e4 aims at it too. It feels like a winning attack for Black. [%cal Rc5f2,Re4f2] }
+( 4... d5 { [4...d5: No crook today] The solid move. No crook today: Black supports the knight. }
+5. Nbd2 { Challenge the knight. } 5... Nxd2 { Black trades. } 6. Bxd2
+{ Recapture with the bishop. Normal development, a small edge for White. } 6... c5
+{ Black grabs space. } 7. c3 { Hold the centre. } 7... Nc6 { Develop. } 8. Bd3
+{ Develop and get ready to castle. A normal game, slightly better for White. } ) 5. Bc4 $1
+{ The bait. Develop the bishop toward f7 and simply leave f2 alone. You are inviting the knight to fork your queen and rook. Engine's top move. [%cal Yc4f7] }
+5... Nxf2
+{ The crook strikes. Nxf2 forks your queen on d1 and your rook on h1. Almost every player grabs this. [%cal Rf2d1,Rf2h1] }
+( 5... Bxf2+
+{ [5...Bxf2+: the bishop crook] A different crook: the bishop takes on f2 with check. [%cal Rf2e1] }
+6. Kf1 $1
+{ Kf1! The king attacks the bishop and steps out of the knight's reach. (6.Ke2 is only about equal.) [%cal Gf1f2] }
+6... d5 { Black blocks your bishop's view of f7. } 7. Qxd5
+{ Take on d5 and offer the queen trade. } 7... Qxd5 { Black trades. } 8. Bxd5
+{ Recapture. Your bishop now hits the e4 knight. } 8... f5 { Black defends the knight. } 9. exf6
+{ Capture en passant. } 9... Nxf6 { Black takes back. } 10. Kxf2
+{ The king takes the bishop. Now you have a piece more for two pawns. } 10... Nxd5
+{ Black grabs your bishop. } 11. Re1+ { Check, and your rook joins. White is up a piece. } ) ( 5...
+d5 { [5...d5: Queen trade] Black attacks your bishop. } 6. Qxd5
+{ Take with the queen: it attacks the e4 knight and f7. } 6... Qxd5 { Black trades queens. } 7.
+Bxd5 { Recapture. Your bishop still hits the knight and f7. } 7... Nxf2
+{ The crook still forks... just the rook this time. [%csl Rh1] } 8. Rf1 $1
+{ The rook escapes with tempo, attacking the knight. } 8... Ng4 { The knight runs. } 9. Ng5
+{ Attack f7 twice. White is better. [%cal Yg5f7,Yd5f7] } ) ( 5... O-O
+{ [5...O-O: Double attack] Black castles, so f7 is guarded. } 6. Qd5 $1
+{ Double attack: Qd5 hits the e4 knight and the c5 bishop. [%cal Rd5e4,Rd5c5] } 6... c6
+{ Black tries to hit your queen. } 7. Qxe4 { Take the knight. } 7... d5
+{ Black attacks your bishop and queen. } 8. exd6
+{ Capture en passant. You have won the knight and White is clearly better. } ) 6. Bxf7+ $3
+{ Blast! Don't save the queen yet. Throw the bishop in first and drag the king into the open. Saving the queen with 6.Qd5 or 6.Qe2 is about a pawn or two worse. Bxf7+ is the engine's top move by a clear margin. [%cal Gc4f7] }
+6... Kxf7 { Taking is Black's best. (6...Ke7? and 6...Kf8 are worse; see their lines.) } ( 6... Ke7
+$4 { [6...Ke7? Lose the queen] Refusing the bishop. It walks into a pin. } 7. Bg5+ $1
+{ Check with the other bishop. It skewers the king and the queen on d8 behind it. [%cal Rg5d8] }
+7... Kxf7 { Black grabs the bishop on f7. } 8. Qd5+ { Check! Now the king can't defend d8. } 8...
+Ke8 { Forced back. } 9. Bxd8 { Win the queen. You are completely winning. } ) ( 6... Kf8
+{ [6...Kf8: Rook revenge] The king steps aside and leaves your bishop on f7 for now. } 7. Qd5
+{ Queen out of the fork with a double threat: Qxc5+ and Bh5. The f7 bishop shields the queen's path. [%cal Gd5c5] }
+7... Nxh1 { The crook takes the rook. [%csl Rh1] } 8. Bh5
+{ Save the bishop: it was hanging to the king. } 8... Qe7 { Black defends. } 9. Bg5
+{ Develop with a hit on the queen. [%cal Yg5e7] } 9... Bf2+ { A check to annoy you. } 10. Ke2
+{ The king walks up. It's safe on e2. } 10... Qe6 { The queen offers a trade on d5. } 11. Nc3
+{ Develop and clear the back rank. } 11... h6 { Black kicks the bishop. } 12. Bd2
+{ Bishop back to d2: now the whole back rank from a1 to h1 is empty. [%cal Ga1h1] } 12... g6
+{ Black attacks your h5 bishop. } 13. Rxh1
+{ Arrest the crook! Your other rook slides all the way to h1 and takes the knight. White is better. [%csl Gh1] }
+) 7. Qd5+
+{ Bust. Check! The queen jumps out of the fork with tempo and also hits the bishop on c5. The king must move, so the bishop falls. [%cal Yd5f7,Gd5c5] }
+7... Kg6
+{ Black's best king move. (7...Ke8 runs into 8.Bg5!, and 7...Kf8 or 7...Ke7 lose to 8.Qxc5+.) } (
+7... Ke8 $2
+{ [7...Ke8: hit the queen first] The king runs home. It looks safest, but it lets your bishop hit the queen. }
+8. Bg5 $1
+{ Don't take c5 yet! Bg5 hits the queen first. (8.Qxc5 Nxh1 is only about equal.) [%cal Rg5d8] }
+8... Be7 { Black's best: the bishop drops back to block. } 9. Bxe7 { Trade bishops. } 9... Qxe7
+{ Black recaptures. } 10. Kxf2
+{ The king arrests the crook on f2 before it ever reaches your rook. [%csl Gf2] } 10... Na6
+{ Black develops. } 11. Nc3 { Develop and guard your queen. } 11... Qc5+
+{ A check to force the queens off. } 12. Kg3 { The king steps up. It's safe on g3. } 12... Qxd5
+{ Queens come off. } 13. Nxd5
+{ Recapture with the knight on its dream square. Your rook is safe, Black's king is weak, and White is clearly better. }
+) ( 7... Kf8 $4
+{ [7...Kf8? Caught red-handed] A losing king move: f8 is in line with your queen once it takes c5. }
+8. Qxc5+ { Take the bishop with check. } 8... d6 { Black must block. } 9. Qxf2
+{ The crook is caught before it can steal. The queen takes the knight on f2. You are up a piece and your rook is safe. [%csl Gf2] }
+) 8. Qxc5
+{ Bank. Take the bishop. Your h1 rook is left hanging on purpose: this is the rook sacrifice. [%cal Gd5c5] [%csl Rh1] }
+8... Nxh1
+{ The crook takes the rook... and walks into jail. From h1 the knight can only go to f2 (your queen covers it) or g3 (your h2 pawn covers it). It can never get out. [%cal Gc5f2] [%csl Rf2,Rg3,Yh1] }
+9. Nc3
+{ Develop and hunt. Count it up: you gave rook + bishop + pawn and took back bishop + pawn, and the jailed knight is yours whenever you want it. Black's king sits on g6 with no defenders. The engine rates it about equal to slightly better for White; in a real game Black is in big trouble. [%cal Yc3d5,Yc3e4] }
+9... d6 { Black's most solid try: open the c8 bishop. } ( 9... Re8 $4
+{ [9...Re8? The king hunt] A natural move that loses. It hands you a king hunt. } 10. Qc4
+{ Queen to c4: now Qf7 and Nh4+ are coming. [%cal Yc4f7] } 10... d6
+{ Black opens the bishop, but it's too late. } 11. Nh4+ $1
+{ Knight check! Drive the king up the board. } 11... Kh5 { The best of bad squares. } 12. Qf7+
+{ Queen check. The king has to take the knight and walk further in. [%cal Rf7h5] } 12... Kxh4
+{ Forced. } 13. g3+ { Pawn check. The king is now on your side of the board. } 13... Kg4
+{ The king flees forward. } 14. Qxg7+ { Grab g7 with check. } 14... Kh3 { Still running. } 15.
+Qxh7+ { And h7, with check. } 15... Kg2 { The king heads for your jail cell. } 16. Qe4+
+{ Check from the long diagonal... [%cal Ye4h1] } 16... Kh3 { Back to h3. } 17. Qxh1
+{ Arrested! The queen takes the crook on h1. You are up material and Black's king is stranded on h3. [%csl Gh1] }
+) ( 9... b6 $4
+{ [9...b6? Rob the robber] Black wants to develop the bishop to b7, but it leaves the a8 rook loose. }
+10. Qc4 { Queen to c4, threatening checks on the long diagonal. } 10... h6
+{ Making room for the king. } 11. Qe4+
+{ Check on e4, and the queen also lines up on the a8 rook. [%cal Re4a8] } 11... Kf7
+{ The king steps back. } 12. Qxa8
+{ Rob the robber. You steal Black's rook back. Now you are winning. } ) 10. Qc4
+{ The queen eyes g8 and e6 and stays near the king. [%cal Yc4g8] } 10... h6
+{ Black makes an escape square on h7. } 11. Nd5
+{ The knight jumps to d5, a dream square. It eyes c7, e7 and f6. [%cal Yd5e7,Yd5c7] } 11... Nc6
+{ Black finally develops. } 12. e6
+{ Push! The e-pawn cuts Black in half: the c8 bishop and the queen can't work together. [%cal Ye5e6] }
+12... Kh7 { The king hides in the corner. } 13. Qe4+ { Check, keeping the king in its box. } 13...
+Kg8 { Forced back home. } 14. e7 $1
+{ e7! The pawn forks d8 and f8, one step from becoming a queen. Black's whole army is tied up. [%cal Re7d8,Re7f8] }
+14... Qe8 { The only way to hold e8. } 15. Be3
+{ Develop the last piece. You will castle queenside next. Black is tied in knots, and your h1 prisoner is still in jail. }
+*

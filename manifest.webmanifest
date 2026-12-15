@@ -1,0 +1,22 @@
+{
+  "name": "Opening Forge",
+  "short_name": "Opening Forge",
+  "description": "Build your own chess openings, find the traps real players fall into, and train them until they stick.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "categories": ["games", "education"],
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Train", "url": "./#/train", "description": "Review the moves that are due" },
+    { "name": "Trap Lab", "url": "./#/traps", "description": "Find traps real players fall into" }
+  ]
+}

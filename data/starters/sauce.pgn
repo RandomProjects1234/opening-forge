@@ -1,0 +1,9 @@
+[Event "McDonald's Is Out of My Favorite Sauce Gambit"]
+[Site "Opening Forge starter"]
+[White "Me"]
+[Black "?"]
+[Result "*"]
+[Orientation "white"]
+
+{Against the Philidor-style 1...d6. Slow, quiet moves (a4!) lure Black into ...h6, then two sacrifices in a row open the king.}
+1. e4 d6 2. Bc4 {Point the bishop at f7. [%cal Gc4f7]} 2... Nd7 3. Nf3 e5 4. a4 {A quiet move that keeps the bishop safe from ...b5.} 4... a6 5. d4 h6 6. dxe5 dxe5 7. Bxf7+ $3 {The first brilliant: the bishop is given up to drag the king out.} 7... Kxf7 8. Nxe5+ $3 {The second brilliant: another piece, and the black king is wide open. [%cal Gd1h5,Gd1d7]} *

@@ -1,0 +1,9 @@
+[Event "Tom Pearly Gambit"]
+[Site "Opening Forge starter"]
+[White "Me"]
+[Black "?"]
+[Result "*"]
+[Orientation "white"]
+
+{T-O-M: Target f7 with the bishop, Offer the d-pawn (the pearl), then bring the queen out to Mate on f7. Made for fast beginner games. If your opponents start defending well, switch to 4.Nf3 and you are in the Scotch Gambit.}
+1. e4 e5 2. Bc4 {T for Target. The bishop aims at f7, the weakest square near Black's king. [%cal Gc4f7]} 2... Nc6 3. d4 {O for Offer: the pearl. The d-pawn is offered to open lines toward Black's king. [%cal Gd4e5]} 3... exd4 (3... Nxd4 4. Nf3 {Develop with a hit on e5. [%cal Gf3e5]} 4... c6 5. Bxf7+ Kxf7 6. Nxe5+ Kf6 $4 {The king walks forward. Now the hunt begins.} 7. Bg5+ $3 {The bishop is offered: the king must take it.} 7... Kxg5 8. Nf7+ {A discovered fork.} 8... Kg6 9. Nxd8 {The queen falls.}) 4. Qh5 {M for Mate: Qxf7 is mate if Black is careless. [%cal Gh5f7,Gc4f7]} 4... Qe7 {The best defence. Against careful players the engine prefers Black here, so use 4.Nf3 (Scotch Gambit) against stronger opponents.} (4... Nf6 $4 5. Qxf7# {Scholar's-style mate.}) (4... g6 {Blocks the queen's view of f7 for a moment.}) *

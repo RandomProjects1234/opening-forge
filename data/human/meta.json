@@ -1,0 +1,40 @@
+{
+ "source": "Lichess open database (database.lichess.org), CC0",
+ "file": "lichess-2026-11-part.pgn.zst",
+ "games": 4813764,
+ "positions": 106024,
+ "moves": 581191,
+ "bands": [
+  {
+   "min": 0,
+   "max": 1199
+  },
+  {
+   "min": 1200,
+   "max": 1499
+  },
+  {
+   "min": 1500,
+   "max": 1799
+  },
+  {
+   "min": 1800,
+   "max": 2099
+  },
+  {
+   "min": 2100,
+   "max": 4000
+  }
+ ],
+ "maxPly": 28,
+ "minGames": 40,
+ "speeds": {
+  "rapid": 883436,
+  "blitz": 2230046,
+  "bullet": 1679274,
+  "ultra": 57113,
+  "corr": 4959,
+  "classical": 32138
+ },
+ "built": "2026-12-14"
+}

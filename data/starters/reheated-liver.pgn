@@ -1,0 +1,9 @@
+[Event "Reheated Liver Gambit"]
+[Site "Opening Forge starter"]
+[White "Me"]
+[Black "?"]
+[Result "*"]
+[Orientation "white"]
+
+{Two Knights with 4.Ng5. Instead of the plain Fried Liver (6.Nxf7, only the engine's second choice), play 6.d4! first. After ...h6 or ...Be7, the knight sacrifice on f7 becomes the engine's clear top move: a real brilliant.}
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 {Attack f7 twice. [%cal Gg5f7,Gc4f7]} 4... d5 5. exd5 Nxd5 (5... h6 $2 6. Nxf7 $3 {Take at once.}) (5... Bg4 $2 6. Nxf7 $3 {Ignore the attack on your queen and take on f7.}) 6. d4 $1 {The key move: open the centre first, then sacrifice. [%cal Gd4e5]} 6... h6 (6... Be7 7. Nxf7 $3 {Now Nxf7 is the clear top move.} 7... Kxf7) (6... exd4 7. O-O h6 8. Re1+ {Check first, before any sacrifice.}) (6... Nxd4 7. c3 {Kick the knight.}) (6... Bb4+ 7. c3 {Block and gain time.}) 7. Nxf7 $3 {The brilliant: the knight goes and the black king is dragged into the open. [%cal Gg5f7]} 7... Kxf7 8. Qf3+ {Queen in with check, hitting the d5 knight. [%cal Gf3d5]} *
