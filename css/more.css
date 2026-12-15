@@ -251,3 +251,13 @@ body.reduce-motion .confetti { display: none; }
 .storage-status { gap: 8px; margin-top: 8px; }
 .storage-status .row { gap: 8px; align-items: center; }
 .storage-status .dim { line-height: 1.45; }
+
+/* opening cards: footer pinned to the bottom so cards in a row line up; edit time at the end of the tags row */
+.op-card .meta { flex: 1 1 auto; }
+.op-card .meta > .row.wrap { margin-bottom: 4px; align-items: center; }
+.op-card .meta > .progress { margin-top: auto; }
+.op-card .when { margin-left: auto; white-space: nowrap; }
+
+/* editor: a long opening name ends in an ellipsis instead of being cut mid-letter */
+.op-title { min-width: 0; }
+.op-title input { min-width: 0; text-overflow: ellipsis; }

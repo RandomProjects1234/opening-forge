@@ -94,7 +94,7 @@ async function recheck(cache, req, hit) {
 async function networkFirst(req) {
   const cache = await caches.open(CODE);
   try {
-    const res = await fetch(req);
+    const res = await fetch(req, { cache: 'no-cache' }); // always ask the server (a 304 when unchanged), never a stale HTTP-cache copy
     if (storable(res)) cache.put(req, res.clone()).catch(() => {});
     return res;
   } catch (err) {

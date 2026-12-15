@@ -7,6 +7,8 @@ app: no account, no server, everything runs in your browser (Stockfish too).
 **Use it now:** <https://games.randomstuff.world/opening-forge/>. It works
 offline after the first visit and can be installed as an app.
 
+![The opening editor: a move tree with notes and grades, Stockfish lines and what real players chose](screenshot.jpg)
+
 ## What it does
 
 - **My openings**: a move-tree editor with variations, comments, move and
@@ -98,6 +100,7 @@ site.
 ```
 index.html, css/          the app shell and styles
 sw.js, manifest.webmanifest, icons/   offline mode and app install
+card.jpg, screenshot.jpg   homepage card and link preview / README image
 js/core/                  board, move generation, quick evaluation
 js/engine/                Stockfish workers (live engine and a batch pool)
 js/human/                 real-game tree, human move model, scouting

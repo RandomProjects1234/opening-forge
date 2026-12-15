@@ -128,14 +128,14 @@ export async function render(view) {
           s.due ? h('span.chip.warn', `${s.due} due`) : null,
           s.fresh ? h('span.chip', `${s.fresh} new`) : null,
           s.total && !s.fresh && !s.due ? h('span.chip.good', 'up to date') : null,
-          op.tags.slice(0, 3).map((t) => h('span.chip.accent', t))),
-        h('div.progress', { style: { marginTop: '8px' } }, h('i', { style: { width: (s.total ? (s.learned / s.total) * 100 : 0) + '%' } })),
+          op.tags.slice(0, 3).map((t) => h('span.chip.accent', t)),
+          h('span.dim.small.when', { title: 'Edited ' + new Date(op.updated).toLocaleString() }, timeAgo(op.updated))),
+        h('div.progress', h('i', { style: { width: (s.total ? (s.learned / s.total) * 100 : 0) + '%' } })),
         h('div.row.card-actions', { onclick: (e) => e.stopPropagation() },
           h('a.btn.small', { href: `#/edit/${op.id}` }, icon('edit'), 'Edit'),
           h('a.btn.small', { href: `#/train/${op.id}` }, icon('train'), 'Train'),
           h('a.btn.small.ghost', { href: `#/traps/${op.id}`, title: 'Trap Lab' }, icon('trap')),
           h('div.spacer'),
-          h('span.dim.small', timeAgo(op.updated)),
           h('button.icon-btn', { title: 'More', onclick: (e) => moreMenu(e, op) }, icon('menu')))));
     return el;
   }

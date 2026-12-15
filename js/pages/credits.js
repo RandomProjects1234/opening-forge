@@ -69,5 +69,6 @@ export async function render(view) {
       h('li', 'Icons are drawn for this site. Fonts are the ones already on your computer.'))),
     h('h2', { style: { marginTop: '28px' } }, 'License'),
     h('div.card', h('p', { style: { margin: 0 } }, 'Because it includes Chessground and Stockfish, Opening Forge is distributed under the ', h('b', 'GNU General Public License v3.0 or later'), '. You may use, study, share and change it; if you share a changed version, share its source under the same license.'),
+      h('p', { style: { margin: '10px 0 0' } }, 'Source code: ', h('a', { href: 'https://github.com/RandomProjects1234/opening-forge', target: '_blank', rel: 'noopener' }, 'github.com/RandomProjects1234/opening-forge')),
       h('div.row', { style: { gap: '8px', marginTop: '10px' } }, icon('heart', 'tiny'), h('span.small.dim', 'Your openings, progress and settings never leave your browser unless you export them.'))));
 }
